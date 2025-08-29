@@ -1,0 +1,155 @@
+/* ===================================
+   Custom Fonts
+   =================================== */
+body {
+  --text-base: 1rem;
+  /* Base size */
+  --text-xs: calc(var(--text-base) / 1.2);
+  /* ~0.833rem */
+  --text-sm: calc(var(--text-base) * 0.9);
+  /* optional smaller than base */
+  --text-lg: calc(var(--text-base) * 1.2);
+  /* 1.2rem */
+  --text-xl: calc(var(--text-lg) * 1.2);
+  /* 1.44rem */
+  --text-2xl: calc(var(--text-xl) * 1.2);
+  /* 1.728rem */
+  --text-3xl: calc(var(--text-2xl) * 1.2);
+  /* 2.074rem */
+  --text-4xl: calc(var(--text-3xl) * 1.2);
+  /* 2.488rem */
+  --text-5xl: calc(var(--text-4xl) * 1.2);
+  /* 2.986rem */
+  --text-6xl: calc(var(--text-5xl) * 1.2);
+  /* 3.583rem */
+  --text-7xl: calc(var(--text-6xl) * 1.2);
+  /* 4.3rem */
+}
+
+
+/* lato-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/fonts/lato-700.woff2') format('woff2'),
+    url('/fonts/lato-regular.ttf') format('truetype');
+}
+
+/* lato-italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  src: url('/fonts/lato-italic.woff2') format('woff2'),
+    url('/fonts/lato-italic.ttf') format('truetype');
+}
+
+/* lato-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/fonts/lato-700.woff2') format('woff2'),
+    url('/fonts/lato-700.ttf') format('truetype');
+}
+
+/* lato-700italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 700;
+  src: url('/fonts/lato-700italic.woff2') format('woff2'),
+    url('/fonts/lato-700italic.ttf') format('truetype');
+}
+
+/* lato-900 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 900;
+  src: url('/fonts/lato-900.woff2') format('woff2'),
+    url('/fonts/lato-900.ttf') format('truetype');
+}
+
+/* lato-900italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 900;
+  src: url('/fonts/lato-900italic.woff2') format('woff2'),
+    url('/fonts/lato-900italic.ttf') format('truetype');
+}
+
+
+/* ===================================
+   Reset & Base Styles
+   =================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  background-color: #fff;
+  color: var(--color-text-primary);
+  font-family: 'Lato', "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+
+}
+
+/* Media elements */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Form elements */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  cursor: pointer;
+  transition: var(--three);
+}
+
+/* Remove animations if user prefers reduced motion */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
